@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+    <!-- maintainer-needed -->
+    <longdescription lang="en">
+        Basalt is a local large language model inference engine
+        optimized for NVIDIA Blackwell GPUs. It supports hybrid
+        GPU and host-memory inference, native quantized model packs,
+        speculative decoding, and OpenAI-compatible and
+        Anthropic-compatible API endpoints.
+    </longdescription>
+    <upstream>
+        <remote-id type="github">jesdga95/basalt</remote-id>
+    </upstream>
+</pkgmetadata>
