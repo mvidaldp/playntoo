@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+    <!-- maintainer-needed -->
+    <longdescription lang="en">
+        PolyStrata is a local large language model inference engine
+        supporting hybrid GPU and CPU inference, expert caching,
+        long-context KV-cache management, speculative decoding,
+        and OpenAI-compatible and Anthropic-compatible APIs.
+    </longdescription>
+    <upstream>
+        <remote-id type="github">
+            simplexai-labs/PolyStrata
+        </remote-id>
+    </upstream>
+</pkgmetadata>
