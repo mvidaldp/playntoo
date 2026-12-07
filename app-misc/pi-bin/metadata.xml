@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+
+<pkgmetadata>
+    <!-- maintainer-needed -->
+    <longdescription>
+        Pi is an extensible terminal-based AI coding agent
+        supporting cloud providers, subscription authentication,
+        local language models, tool calling, persistent sessions,
+        and TypeScript extensions.
+    </longdescription>
+    <upstream>
+        <remote-id type="github">earendil-works/pi</remote-id>
+        <bugs-to>https://github.com/earendil-works/pi/issues</bugs-to>
+        <changelog>https://pi.dev/changelog</changelog>
+    </upstream>
+</pkgmetadata>
