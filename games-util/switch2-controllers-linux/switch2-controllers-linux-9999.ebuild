@@ -5,7 +5,7 @@ EAPI=8
 
 # Upstream's installer deliberately uses Python 3.12 with bleak 0.22.2
 # as its known-good configuration.
-PYTHON_COMPAT=( python3_14 )
+PYTHON_COMPAT=( python3_14 python3_15 )
 
 inherit git-r3 python-single-r1 systemd
 
@@ -117,13 +117,13 @@ src_install() {
 	Documentation=https://github.com/trevlars/switch2-controllers-linux
 	After=bluetooth.target
 	Wants=bluetooth.target
+	StartLimitIntervalSec=0
 
 	[Service]
 	Type=simple
 	ExecStart=/usr/bin/ngc run
 	Restart=always
 	RestartSec=3
-	StartLimitIntervalSec=0
 
 	# Disable Bazzite-specific emulator reordering hooks. They are irrelevant
 	# on a normal Gentoo installation and the core bridge does not need them.
