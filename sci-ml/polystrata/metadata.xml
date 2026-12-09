@@ -8,6 +8,9 @@
         long-context KV-cache management, speculative decoding,
         and OpenAI-compatible and Anthropic-compatible APIs.
     </longdescription>
+    <use>
+        <flag name="vision">Build strata-vision, the CUDA image encoder used with a model's mmproj file for image input</flag>
+    </use>
     <upstream>
         <remote-id type="github">
             simplexai-labs/PolyStrata
