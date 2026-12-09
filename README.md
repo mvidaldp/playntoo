@@ -1,7 +1,9 @@
 # Playntoo
 
-A community-oriented Gentoo overlay focused on Linux gaming,
-native game ports, performance tooling and a console-like experience.
+A community-oriented Gentoo overlay for a Steam-console-style
+Linux machine that doubles as a local AI inference box. It
+carries native game ports, gaming tools, inference engines,
+drivers and diverse utilities.
 
 ## Vision
 
