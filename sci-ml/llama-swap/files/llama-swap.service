@@ -1,0 +1,14 @@
+[Unit]
+Description=llama-swap local inference router
+ConditionPathExists=/etc/llama-swap/config.yaml
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=llama-swap
+CacheDirectory=llama-swap
+Environment=HOME=/var/lib/llama-swap
+ExecStart=/usr/bin/llama-swap -listen 127.0.0.1:8080 -config /etc/llama-swap/config.yaml
+KillMode=mixed
+TimeoutStopSec=45s
+NoNewPrivileges=yes
