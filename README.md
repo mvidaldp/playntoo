@@ -5,15 +5,6 @@ Linux machine that doubles as a local AI inference box. It
 carries native game ports, gaming tools, inference engines,
 drivers and diverse utilities.
 
-## Vision
-
-Playntoo aims to simplify building and maintaining a Gentoo gaming
-system with Steam, Gamescope, Vulkan, GameMode, MangoHud, Decky and
-other gaming tools.
-
-The long-term goal is a customizable, controller-friendly
-Gentoo gaming experience.
-
 ## Installing the overlay
 
 Install the repository management tool:
